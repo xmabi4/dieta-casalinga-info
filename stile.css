@@ -1,0 +1,16 @@
+/* Pagine legali: si aprono dentro la app e sul sito pubblico. */
+:root { --fg: #1a2427; --muted: #586a6f; --line: #d3dee1; --accent: #1d6e78; --bg: #fff; --avviso: #fff3cd; --avviso-fg: #5c4400; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --fg: #e5eef0; --muted: #9cb0b5; --line: #2a393d; --accent: #5cc2cd; --bg: #0f1719; --avviso: #3a3112; --avviso-fg: #f3dc8a; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 20px 18px 48px; }
+h1 { font-size: 26px; line-height: 1.2; margin: 8px 0 4px; }
+h2 { font-size: 18px; margin: 28px 0 6px; }
+p, li { margin: 6px 0; }
+ul { padding-left: 22px; }
+a { color: var(--accent); }
+.data { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+.avviso { background: var(--avviso); color: var(--avviso-fg); font-weight: 700; text-align: center; padding: 8px 12px; }
+.box { border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { border-top: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+nav.altre { margin-top: 32px; font-size: 14px; color: var(--muted); }
